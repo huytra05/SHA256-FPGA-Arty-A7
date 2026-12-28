@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Dec 19 21:52:02 2026
+| Host         : REDACTED running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file SHA256_Utilization.rpt
+| Design       : SHA256_Arty_A7_Top
+| Device       : xc7a35ticsg324-1L
+| Speed File   : -1L
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------+---------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|          Instance          |           Module          | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------+---------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| SHA256_Arty_A7_Top         |                     (top) |       2123 |       2123 |       0 |    0 | 2584 |      0 |      0 |          0 |
+|   (SHA256_Arty_A7_Top)     |                     (top) |          1 |          1 |       0 |    0 |    2 |      0 |      0 |          0 |
+|   u_sha256_uart            |               SHA256_UART |       2122 |       2122 |       0 |    0 | 2582 |      0 |      0 |          0 |
+|     (u_sha256_uart)        |               SHA256_UART |          5 |          5 |       0 |    0 |  299 |      0 |      0 |          0 |
+|     u_core                 |               SHA256_Core |       1927 |       1927 |       0 |    0 | 1607 |      0 |      0 |          0 |
+|       u_sha256_controller  |         SHA256_Controller |        808 |        808 |       0 |    0 |   32 |      0 |      0 |          0 |
+|       u_sha256_datapath    |           SHA256_Datapath |       1119 |       1119 |       0 |    0 | 1575 |      0 |      0 |          0 |
+|         u_work_registers   |            Work_Registers |        483 |        483 |       0 |    0 |  256 |      0 |      0 |          0 |
+|         u_feed_forward     |              Feed_Forward |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|         u_hash_registers   |            Hash_Registers |        384 |        384 |       0 |    0 |  256 |      0 |      0 |          0 |
+|         u_input_capture    |             Input_Capture |         64 |         64 |       0 |    0 |  513 |      0 |      0 |          0 |
+|         u_message_schedule |          Message_Schedule |         89 |         89 |       0 |    0 |  512 |      0 |      0 |          0 |
+|         u_round_datapath   | Round_Datapath_Precompute |         62 |         62 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     u_padding              |            SHA256_Padding |        133 |        133 |       0 |    0 |  617 |      0 |      0 |          0 |
++----------------------------+---------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
