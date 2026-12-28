@@ -1,0 +1,36 @@
+# Vivado / XSim output. Keep the three reference logs in results/xsim.
+/build/
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+*.jou
+*.wdb
+*.pb
+*.dcp
+*.str
+*.bit
+*.bin
+*.ltx
+*.log
+!results/xsim/*.log
+xsim.dir/
+webtalk*
+vivado_pid*
+# Local Python environment and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/uart_check.csv
+/latency_check.csv
